@@ -27,7 +27,7 @@
     animal: ["https://world-animal-atlas.vercel.app/", "🦁", "Animal"], plant: ["https://world-plant-atlas.vercel.app/", "🌿", "Plant"], myth: ["https://world-myth-atlas.vercel.app/", "🌙", "Myth"],
     card: ["https://world-card-atlas.vercel.app/", "🂡", "Card"], storage: ["https://world-storage-atlas.vercel.app/", "💾", "Storage"], history: ["https://world-history-atlas-seven.vercel.app/", "⚔️", "History"],
     health: ["https://world-health-atlas.vercel.app/", "🩺", "Health"], food: ["https://world-food-atlas.vercel.app/", "🍲", "Food"], sports: ["https://world-sports-atlas.vercel.app/", "🏆", "Sports"],
-    tech: ["https://world-theatre-atlas.vercel.app/", "💻", "Tech"], fashion: ["https://world-fashion-atlas.vercel.app/", "👗", "Fashion"], politics: ["https://world-politics-atlas.vercel.app/", "🗳️", "Politics"],
+    tech: ["https://world-theatre-atlas-sandy.vercel.app/", "💻", "Tech"], fashion: ["https://world-fashion-atlas.vercel.app/", "👗", "Fashion"], politics: ["https://world-politics-atlas.vercel.app/", "🗳️", "Politics"],
     games: ["https://world-games-atlas.vercel.app/", "🎮", "Games"], weather: ["https://world-weather-atlas.vercel.app/", "🌦️", "Weather"], music: ["https://world-music-atlas-psi.vercel.app/", "🎵", "Music"],
     brands: ["https://world-brands-atlas.vercel.app/", "™️", "Brands"], trades: ["https://world-trades-atlas.vercel.app/", "🔨", "Trades"], pokemon: ["https://world-pokemon-card-atlas.vercel.app/", "🎴", "Pokémon cards"] };
   const XPAGE = { money: "finance.html", cars: "motorsport.html" };

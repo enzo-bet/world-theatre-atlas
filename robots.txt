@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://world-theatre-atlas.vercel.app/sitemap.xml
+Sitemap: https://world-theatre-atlas-sandy.vercel.app/sitemap.xml
